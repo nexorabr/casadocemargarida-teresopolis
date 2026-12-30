@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Casa Doce Margarida | Confeitaria e café em Teresópolis</title>
+<meta name="description" content="Café da manhã, brownie, sanduíches, bolos e cafés na Casa Doce Margarida, Várzea, Teresópolis.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,500;0,700;1,500&family=Albert+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cacau:#2d1a14;--terra:#a8553b;--terra-esc:#8a3f27;--turq:#2f8f8a;--turq-esc:#1f6b67;--mel:#e0a45c;--creme:#f8efe2;--rosa:#f0d9c6;--m:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 'Albert Sans',sans-serif;color:var(--cacau);background:var(--creme);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Besley',serif;font-weight:700;line-height:1.1;overflow-wrap:break-word}
+.w{max-width:1120px;margin:0 auto;padding:0 var(--m)}
+section{padding:72px 0}
+.rot{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--terra-esc);margin-bottom:14px}
+.esc .rot{color:var(--mel)}
+.esc{background:var(--cacau);color:var(--creme)}
+h2{font-size:clamp(30px,6vw,52px);margin-bottom:16px}
+.btn{display:inline-block;background:var(--terra);color:#fff;font-weight:700;padding:16px 26px;border-radius:4px;text-decoration:none}
+.btn.o{background:transparent;border:2px solid currentColor}
+.hero{padding:0;background:var(--terra);color:#fff}
+.hero .pic{aspect-ratio:4/5;max-height:80vh;overflow:hidden;width:100%}
+.hero .pic img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:44px 0 56px;display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.hero .rot{color:var(--rosa)}
+.hero h1{font-size:clamp(38px,10vw,76px)}
+.hero p{font-size:19px;max-width:34em}
+.hero .bt{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.hero .btn{background:var(--creme);color:var(--cacau)}
+.nota{padding:40px 0;background:var(--turq-esc);color:#fff;text-align:center}
+.nota b{font-family:'Besley',serif;font-size:64px;line-height:1;display:block}
+.nota span{font-size:18px}
+.grid{display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}
+.card .pic{aspect-ratio:4/5;overflow:hidden;border-radius:6px}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .ct{padding-top:16px}
+.card h3{font-size:28px;margin-bottom:8px}
+.lk{display:inline-block;margin-top:14px;color:var(--terra-esc);font-weight:700;border-bottom:2px solid currentColor;text-decoration:none;padding:4px 0}
+.frase{padding:96px 0}
+.frase p{font-family:'Besley',serif;font-size:clamp(28px,6.4vw,54px);line-height:1.2;max-width:20em}
+.oc{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+.oc div{background:var(--rosa);padding:34px 26px;border-radius:6px;border-top:6px solid var(--turq)}
+.oc h3{font-size:26px;margin-bottom:10px}
+.oc small{display:block;font-family:'Besley',serif;font-size:44px;color:var(--terra-esc);line-height:1;margin-bottom:10px}
+.loja{display:grid;gap:24px;grid-template-columns:minmax(0,1fr)}
+.loja .pic{overflow:hidden;border-radius:6px;aspect-ratio:4/5}
+.loja img{width:100%;height:100%;object-fit:cover}
+.loja p{margin-top:12px}
+.gal{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.gal .pic{aspect-ratio:1/1;overflow:hidden;border-radius:6px}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal .l{grid-column:1/-1;aspect-ratio:16/10}
+.dep{display:grid;gap:24px;grid-template-columns:minmax(0,1fr)}
+.dep blockquote{background:var(--creme);color:var(--cacau);padding:30px 26px;border-radius:6px;font-size:17px;line-height:1.6}
+.dep cite{display:block;margin-top:16px;font-style:normal;font-weight:700;color:var(--terra-esc)}
+.ped{background:var(--rosa)}
+form{background:var(--creme);padding:28px 22px;border-radius:6px;display:grid;gap:16px;max-width:640px}
+fieldset{border:0;padding:0;display:grid;gap:10px}
+legend{font-family:'Besley',serif;font-size:24px;margin-bottom:10px}
+fieldset label{display:block;padding:14px 16px;border:2px solid #d9c3ab;border-radius:4px;cursor:pointer}
+fieldset label:has(input[type=checkbox]:checked){background:var(--turq-esc);border-color:var(--turq-esc);color:#fff}
+label:has(:focus-visible){outline:3px solid var(--terra);outline-offset:2px}
+fieldset input{margin-right:10px}
+form input[type=text]{width:100%;padding:14px;border:2px solid #d9c3ab;border-radius:4px;font:inherit;background:#fff}
+[data-msg]{background:#fff;padding:14px;border-radius:4px;font-size:15px}
+form .btn{text-align:center}
+details{border-bottom:1px solid #5a3a2e;padding:20px 0}
+summary{font-family:'Besley',serif;font-size:22px;cursor:pointer}
+details p{margin-top:10px;max-width:40em}
+.hr table{border-collapse:collapse;width:100%;max-width:520px;margin:18px 0}
+.hr td{padding:12px 0;border-bottom:1px solid #d9c3ab}
+.hr td:last-child{text-align:right;font-weight:700}
+footer{background:var(--cacau);color:var(--creme);padding:40px 0 110px;font-size:15px}
+.fixo{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;text-align:center;box-shadow:0 6px 20px #0005;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+@media(min-width:760px){
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .oc,.dep{grid-template-columns:repeat(3,minmax(0,1fr))}.dep{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .loja{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:640px}
+ .hero .pic{aspect-ratio:auto;max-height:none;height:100%}
+ .hero .tx{padding:60px 5vw}
+ .fixo{display:none}
+}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+</style></head><body>
+<header class="hero"><div class="pic"><img src="img/topo.jpg" alt="Mesa de café da manhã na Casa Doce Margarida" fetchpriority="high"></div>
+<div class="tx"><div><p class="rot" data-abre="0">Confeitaria e café · Várzea, Teresópolis</p></div>
+<h1 data-abre="1">Casa Doce Margarida</h1>
+<p data-abre="2">Café da manhã, doces, sanduíches e cafés para uma pausa sem pressa. Escolha o que vai hoje e peça pelo WhatsApp.</p>
+<div class="bt" data-abre="3"><a data-btn class="btn" href="https://wa.me/5521990416767?text=Oi%2C%20Casa%20Doce%20Margarida%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn" href="#vitrine">Ver o que tem</a></div></div></header>
+<div class="nota"><div class="w"><b>4,8</b><span>nota no Google, com 85 avaliações</span></div></div>
+<section id="vitrine"><div class="w"><p class="rot">A vitrine</p><h2>O que a casa serve</h2><p style="margin-bottom:36px">Toque no item e a conversa já abre no WhatsApp com a mensagem pronta.</p><div class="grid"><article class="card" data-entra="sobe"><div class="pic"><img src="img/paes.jpg" alt="Café da manhã" loading="lazy"></div><div class="ct"><h3>Café da manhã</h3><p>Pães, bolinho, frios e fruta numa mesa só, para quem quer começar o dia com calma.</p><a data-btn class="lk" href="https://wa.me/5521990416767?text=Oi%2C%20Casa%20Doce%20Margarida%21%20Vim%20pelo%20site%20e%20quero%20saber%20do%20caf%C3%A9%20da%20manh%C3%A3." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/brownie.jpg" alt="Brownie" loading="lazy"></div><div class="ct"><h3>Brownie</h3><p>Brownie de travessa, para dividir com quem está na mesa.</p><a data-btn class="lk" href="https://wa.me/5521990416767?text=Oi%2C%20Casa%20Doce%20Margarida%21%20Vim%20pelo%20site%20e%20quero%20saber%20do%20brownie." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/sanduiche.jpg" alt="Sanduíche de ciabatta" loading="lazy"></div><div class="ct"><h3>Sanduíche de ciabatta</h3><p>Para o almoço ou para o lanche da tarde.</p><a data-btn class="lk" href="https://wa.me/5521990416767?text=Oi%2C%20Casa%20Doce%20Margarida%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20sandu%C3%ADches." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/bolo.jpg" alt="Bolo com café" loading="lazy"></div><div class="ct"><h3>Bolo com café</h3><p>Um pedaço de bolo e uma xícara quente: a pausa da tarde.</p><a data-btn class="lk" href="https://wa.me/5521990416767?text=Oi%2C%20Casa%20Doce%20Margarida%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20bolos." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/cafe.jpg" alt="Cafés" loading="lazy"></div><div class="ct"><h3>Cafés</h3><p>Espresso, cappuccino, chocolate quente: para esquentar a conversa.</p><a data-btn class="lk" href="https://wa.me/5521990416767?text=Oi%2C%20Casa%20Doce%20Margarida%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20caf%C3%A9s." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="esc frase"><div class="w"><p data-palavras>Um lugar acolhedor, com cara de casinha de vó, onde dá para comer bem e ter um momento de calma.</p></div></section>
+<section><div class="w"><p class="rot">Quando vir</p><h2>Para cada hora do dia</h2><div class="oc">
+<div data-entra="sobe"><small>01</small><h3>Fim da manhã</h3><p>Um café e uma mesa de café da manhã para começar o dia com calma.</p></div>
+<div data-entra="sobe"><small>02</small><h3>Lanche da tarde</h3><p>Sanduíche, bolo e uma xícara quente para a conversa render.</p></div>
+<div data-entra="sobe"><small>03</small><h3>Com quem você gosta</h3><p>Uma travessa de brownie no meio da mesa e tempo para ficar.</p></div></div></div></section>
+<section class="esc"><div class="w"><p class="rot">A casa</p><h2>Chegue, sente, fique</h2><div class="loja">
+<div data-entra="sobe"><div class="pic"><img src="img/loja1.jpg" alt="Entrada da Casa Doce Margarida" loading="lazy"></div><p>Mesas de madeira, plantas e um pátio por dentro.</p></div>
+<div data-entra="sobe"><div class="pic"><img src="img/loja2.jpg" alt="Varanda da Casa Doce Margarida com margaridas" loading="lazy"></div><p>R. Fernando Martins, 49, Várzea, Teresópolis. A varanda te espera.</p></div></div></div></section>
+<section><div class="w"><p class="rot">Da mesa</p><h2>Mais um pouco</h2><div class="gal">
+<div class="pic l"><img src="img/g-sand.jpg" alt="Sanduíche de ciabatta" loading="lazy"></div>
+<div class="pic"><img src="img/g-brownie.jpg" alt="Brownie" loading="lazy"></div>
+<div class="pic"><img src="img/cafe.jpg" alt="Xícara de café" loading="lazy"></div></div></div></section>
+<section class="esc"><div class="w"><p class="rot">Quem deu 5 estrelas</p><h2>O que dizem no Google</h2><div class="dep">
+<blockquote>Um lugar acolhedor, não só pelo ambiente mas também pelo atendimento. A atendente Ana é um fenômeno! Tudo que comi estava delicioso: a Torrada Petrópolis Napolitana de tomate confitado, parmesão e pesto com um Capuccino Italiano com caramelo, simplesmente sensacionais. Na sequência, tomei um Espresso (eles trabalham com o café Illy, que eu particularmente amo!), com uma Verrine de uva com ninho e chocolate meio amargo e biscoitinho de cacau. Sem comentários, um equilíbrio perfeito! Indico com tranquilidade para quem deseja comer bem e ter um momento de calma! Ah! A decoração do lugar é um charme à parte, lembra casa de vó.<cite>Esther R., no Google</cite></blockquote>
+<blockquote>Estivemos hoje na Casa Doce Margarida pela primeira vez para um lanche da tarde.<br>O atendimento foi excelente, casinha muito charmosa e as atendentes muito simpáticas.<br>Pedimos frapuccino e 2 sanduíches de ciabata. Os sanduíches estavam caprichosos e deliciosos e o frapuccino idem.<br>Ao final fomos agradecer à Miriam pelo delicioso sanduíche e atendimento e acabamos com uma boa conversa demorada, já no final do expediente.<br>Para se ter atendimento de excelência,  basta ter competência e fazer tudo com amor. Parabéns á Casa Doxe Margarida 👏🥰<cite>Marcelo P., no Google</cite></blockquote></div></div></section>
+<section class="ped"><div class="w"><p class="rot">Monte o pedido</p><h2>O que vai hoje?</h2>
+<form data-pedido="5521990416767" data-oi="Oi, Casa Doce Margarida! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>Escolha o que quiser</legend>
+<label><input type="checkbox" value="café da manhã" checked>Café da manhã</label>
+<label><input type="checkbox" value="brownie">Brownie</label>
+<label><input type="checkbox" value="sanduíche de ciabatta">Sanduíche de ciabatta</label>
+<label><input type="checkbox" value="bolo">Bolo</label>
+<label><input type="checkbox" value="café">Café</label>
+<label><input type="checkbox" value="chocolate quente">Chocolate quente</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Casa Doce Margarida! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5521990416767?text=Oi%2C%20Casa%20Doce%20Margarida%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="esc"><div class="w"><p class="rot">Dúvidas</p><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque os itens acima e toque em enviar: a conversa abre no WhatsApp com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp: os valores são passados na conversa.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>De segunda a sexta, das 11h às 19h. Sábado, das 9h às 19h. Domingo fechado.</p></details>
+<details><summary>Como chego?</summary><p>R. Fernando Martins, 49, Várzea, Teresópolis. Procure a casa pelo nome no Google Maps.</p></details></div></section>
+<section class="hr"><div class="w"><p class="rot">Horário e endereço</p><h2>Venha tomar um café</h2>
+<table><tr><td>Segunda a sexta</td><td>11h às 19h</td></tr><tr><td>Sábado</td><td>9h às 19h</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table>
+<p>R. Fernando Martins, 49, Várzea, Teresópolis - RJ</p><p style="margin-top:20px"><a data-btn class="btn" href="https://wa.me/5521990416767?text=Oi%2C%20Casa%20Doce%20Margarida%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Falar no WhatsApp</a></p></div></section>
+<footer><div class="w">Casa Doce Margarida · Teresópolis, RJ</div></footer>
+<a data-btn class="btn fixo" id="fx" href="https://wa.me/5521990416767?text=Oi%2C%20Casa%20Doce%20Margarida%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
